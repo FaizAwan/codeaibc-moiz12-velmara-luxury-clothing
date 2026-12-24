@@ -1,2 +1,5 @@
-# codeaibc-moiz12-velmara-luxury-clothing
-VELMARA Luxury Clothing by Moiz Ur Rehman
+# VELMARA Luxury Clothing
+
+Built by **Moiz Ur Rehman** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/moiz12/velmara-luxury-clothing/
